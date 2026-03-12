@@ -1,0 +1,30 @@
+# Node modules and build output
+node_modules/
+dist/
+build/
+.npm/
+
+# Local Node binary download
+node/
+node.zip
+
+# Python Virtual Environments
+venv/
+.env/
+__pycache__/
+
+# Environment variables
+.env
+.env.local
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Discarded script outputs
+synopsis_output.txt
